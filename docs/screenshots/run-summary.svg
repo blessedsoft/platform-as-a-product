@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+  <rect width="1100" height="650" fill="#f4f7fb"/>
+  <rect x="35" y="30" width="1030" height="590" rx="12" fill="white" stroke="#c8d2e1"/>
+  <circle cx="65" cy="60" r="7" fill="#ff5f57"/><circle cx="88" cy="60" r="7" fill="#febc2e"/><circle cx="111" cy="60" r="7" fill="#28c840"/>
+  <text x="55" y="112" font-family="Arial" font-size="22" fill="#263449">Northstar golden path — generation and tests</text>
+  <rect x="55" y="145" width="990" height="360" rx="6" fill="#111827"/>
+  <text x="85" y="200" font-family="Consolas, monospace" font-size="22" fill="#f8fafc">&gt; python scripts/create_service.py payments-api --output generated</text>
+  <text x="85" y="245" font-family="Consolas, monospace" font-size="22" fill="#9fe870">Created generated\payments-api</text>
+  <text x="85" y="315" font-family="Consolas, monospace" font-size="22" fill="#f8fafc">&gt; python -m unittest discover -s generated\payments-api\tests -v</text>
+  <text x="85" y="365" font-family="Consolas, monospace" font-size="22" fill="#9fe870">Ran 4 tests in 0.005s</text>
+  <text x="85" y="410" font-family="Consolas, monospace" font-size="25" fill="#9fe870">OK</text>
+  <text x="55" y="565" font-family="Arial" font-size="18" fill="#53657d">Captured during the Northstar demo run</text>
+</svg>

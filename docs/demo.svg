@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+  <rect width="1000" height="330" fill="#0f172a"/>
+  <text x="40" y="55" fill="#e2e8f0" font-family="Arial" font-size="28" font-weight="bold">Northstar golden path</text>
+  <text x="40" y="84" fill="#94a3b8" font-family="Arial" font-size="16">One command creates a service ready to run, test, deliver, observe, and own.</text>
+  <g font-family="Arial" font-size="16" text-anchor="middle">
+    <rect x="40" y="135" width="170" height="105" rx="12" fill="#1d4ed8"/><text x="125" y="170" fill="white">1. Generate</text><text x="125" y="198" fill="#bfdbfe" font-size="13">create_service.py</text><text x="125" y="220" fill="#bfdbfe" font-size="13">service skeleton</text>
+    <rect x="290" y="135" width="170" height="105" rx="12" fill="#047857"/><text x="375" y="170" fill="white">2. Verify</text><text x="375" y="198" fill="#a7f3d0" font-size="13">unit tests</text><text x="375" y="220" fill="#a7f3d0" font-size="13">CI workflow</text>
+    <rect x="540" y="135" width="170" height="105" rx="12" fill="#b45309"/><text x="625" y="170" fill="white">3. Operate</text><text x="625" y="198" fill="#fde68a" font-size="13">/health</text><text x="625" y="220" fill="#fde68a" font-size="13">/metrics</text>
+    <rect x="790" y="135" width="170" height="105" rx="12" fill="#7c3aed"/><text x="875" y="170" fill="white">4. Own</text><text x="875" y="198" fill="#ddd6fe" font-size="13">README</text><text x="875" y="220" fill="#ddd6fe" font-size="13">Dockerfile</text>
+  </g>
+  <g stroke="#94a3b8" stroke-width="3" fill="none"><path d="M215 188h65m-10-8 10 8-10 8"/><path d="M465 188h65m-10-8 10 8-10 8"/><path d="M715 188h65m-10-8 10 8-10 8"/></g>
+</svg>
